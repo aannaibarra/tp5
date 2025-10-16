@@ -1,34 +1,32 @@
-package situacion2; 
-
+package situacion2;
 
 public class Ingreso implements Operacion {
     private double monto;
     private String origen;
     private Metadatos metadatos;
-    private boolean registrado;
 
-    public Ingreso(double monto, String origen, Metadatos metadatos) {
+    public Ingreso(double monto, String origen, Metadatos metadatos) throws OperacionInvalidaException {
+        if (monto <= 0) {
+            throw new OperacionInvalidaException("El monto debe ser mayor que cero.");
+        }
+        if (origen == null || origen.trim().isEmpty()) {
+            throw new OperacionInvalidaException("El origen no puede estar vacío.");
+        }
+        if (metadatos == null || metadatos.getResponsable() == null) {
+            throw new OperacionInvalidaException("Se requiere un responsable en los metadatos.");
+        }
+
         this.monto = monto;
         this.origen = origen;
         this.metadatos = metadatos;
     }
 
-    @Override
-    public boolean validar() {
-        registrado = (monto > 0 && origen != null && !origen.isEmpty()
-                      && metadatos.getResponsable() != null);
-        return registrado;
-    }
 
     @Override
     public String generarResumen() {
-        if (registrado) {
-            return "Ingreso registrado: monto=" + monto +
-                   ", origen=" + origen +
-                   ", " + metadatos.toString();
-        } else {
-            return "ALERTA: Ingreso invalido (monto debe ser > 0, origen y responsable requeridos)";
-        }
+        return "Ingreso registrado: monto=" + monto +
+               ", origen=" + origen +
+               ", " + metadatos.toString();
     }
 
     @Override
