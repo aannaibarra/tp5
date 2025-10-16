@@ -1,8 +1,5 @@
 package situacion1;
-
-
 import java.time.LocalDate;
-
 
 public abstract class Documento {
     private String titulo;

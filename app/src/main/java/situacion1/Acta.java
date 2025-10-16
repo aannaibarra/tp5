@@ -1,12 +1,11 @@
 package situacion1;
 
-
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
 
-class Acta extends Documento {
+public class Acta extends Documento {
     private LocalDateTime fechaInicioSesion;
     private LocalDateTime fechaFinSesion;
     private List<String> asistentes;

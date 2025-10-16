@@ -3,7 +3,7 @@ package situacion1;
 
 import java.time.LocalDate;
 
-class Informe extends Documento {
+public class Informe extends Documento {
     private String contenido;
     private int paginas;
 
@@ -29,7 +29,8 @@ class Informe extends Documento {
     if (contenido == null || contenido.isEmpty()) {
         throw new ValidacionException("El informe no puede tener contenido vacío.");
     }
-    }
+}
+
 
     @Override
     public void registrarEmision() {

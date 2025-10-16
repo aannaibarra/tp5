@@ -3,7 +3,7 @@ package situacion1;
 import java.time.LocalDate;
 
 
-class Resolucion extends Documento {
+public class Resolucion extends Documento {
     private int numResoluc;
     private String fundamento;
 

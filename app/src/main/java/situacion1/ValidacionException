@@ -1,4 +1,4 @@
-package situacion1.excepciones;
+package situacion1;
 
 public class ValidacionException extends Exception {
     public ValidacionException(String mensaje) {
