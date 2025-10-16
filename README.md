@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # tp4_mu01738_mu01739
+=======
+# tp5_mu01738_mu01739
+>>>>>>> 736ccca533d2e4027bd685a364971ddd60922c70
 
 
 
@@ -15,14 +19,22 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
+<<<<<<< HEAD
 git remote add origin https://gitlab.com/annaibarra/tp4_mu01738_mu01739.git
+=======
+git remote add origin https://gitlab.com/annaibarra/tp5_mu01738_mu01739.git
+>>>>>>> 736ccca533d2e4027bd685a364971ddd60922c70
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
+<<<<<<< HEAD
 - [ ] [Set up project integrations](https://gitlab.com/annaibarra/tp4_mu01738_mu01739/-/settings/integrations)
+=======
+- [ ] [Set up project integrations](https://gitlab.com/annaibarra/tp5_mu01738_mu01739/-/settings/integrations)
+>>>>>>> 736ccca533d2e4027bd685a364971ddd60922c70
 
 ## Collaborate with your team
 
