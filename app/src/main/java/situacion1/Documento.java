@@ -27,7 +27,7 @@ public abstract class Documento {
     public void setFechaDeEmision(LocalDate fechaDeEmision) { this.fechaDeEmision = fechaDeEmision; }
 
     // Métodos abstractos (cada subclase los implementa)
-    public abstract boolean validarFormato();
+    public abstract void validarFormato() throws ValidacionException;
     public abstract void registrarEmision();
     public abstract String generarResumen();
 

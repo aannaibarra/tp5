@@ -22,9 +22,14 @@ class Resolucion extends Documento {
 
     // Implementaciones
     @Override
-    public boolean validarFormato() {
-        return numResoluc > 0 && fundamento != null && !fundamento.isEmpty();
+    public void validarFormato() throws ValidacionException {
+    if (numResoluc <= 0) {
+        throw new ValidacionException("El número de resolución debe ser positivo.");
     }
+    if (fundamento == null || fundamento.isEmpty()) {
+        throw new ValidacionException("La resolución debe tener un fundamento.");
+    }
+}
 
     @Override
     public void registrarEmision() {

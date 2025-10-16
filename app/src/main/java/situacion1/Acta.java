@@ -37,9 +37,14 @@ class Acta extends Documento {
 
     // Implementaciones
     @Override
-    public boolean validarFormato() {
-        return fechaInicioSesion != null && fechaFinSesion != null && asistentes != null && !asistentes.isEmpty();
+    public void validarFormato() throws ValidacionException {
+    if (fechaInicioSesion == null || fechaFinSesion == null) {
+        throw new ValidacionException("Las fechas de inicio y fin de sesión no pueden ser nulas.");
     }
+    if (asistentes == null || asistentes.isEmpty()) {
+        throw new ValidacionException("El acta debe tener al menos un asistente.");
+    }
+}
 
     @Override
     public void registrarEmision() {

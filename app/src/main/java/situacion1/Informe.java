@@ -21,9 +21,14 @@ class Informe extends Documento {
     public void setPaginas(int paginas) { this.paginas = paginas; }
 
     // Implementaciones
-    @Override
-    public boolean validarFormato() {
-        return paginas > 0 && contenido != null && !contenido.isEmpty();
+   @Override
+    public void validarFormato() throws ValidacionException {
+    if (paginas <= 0) {
+        throw new ValidacionException("El informe debe tener al menos una página.");
+    }
+    if (contenido == null || contenido.isEmpty()) {
+        throw new ValidacionException("El informe no puede tener contenido vacío.");
+    }
     }
 
     @Override
